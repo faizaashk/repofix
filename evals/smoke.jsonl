@@ -1,0 +1,3 @@
+{"id":"discount","repo":"examples/shop","issue":"A 10% discount on two $20 items returns 4 instead of 36; no discount should return 40.","expected_files":["cart.py"]}
+{"id":"shipping","repo":"examples/shop","issue":"Shipping should be free at a subtotal of exactly 50, but shipping(50) returns 5.","expected_files":["cart.py"]}
+{"id":"ratings","repo":"examples/shop","issue":"average_rating([]) crashes. Empty ratings must return zero.","expected_files":["cart.py"]}

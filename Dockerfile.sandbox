@@ -1,0 +1,5 @@
+FROM python:3.12-slim
+# Add project-specific pinned dependencies here at build time if needed.
+WORKDIR /repo
+USER 65534:65534
+CMD ["python", "--version"]
